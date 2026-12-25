@@ -1,0 +1,20 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Segoe UI", system-ui, Roboto, sans-serif;
+  --color-brand-blue: #1e7ad6;
+  --color-brand-orange: #f5921e;
+  --color-brand-green: #4fb848;
+  --color-brand-pink: #e01e84;
+  --color-brand-teal: #0f5f5c;
+  --color-ink: #111113;
+}
+
+body {
+  margin: 0;
+  color: #27272a;
+}
+
+html {
+  scroll-behavior: smooth;
+}
